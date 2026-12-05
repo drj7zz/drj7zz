@@ -5,11 +5,11 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · drj7zz</sub></p>
 <h1>DRJ</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>Full-stack engineer</h2>
 <p>Full Stack Developer | IT Student</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Nepal</sub></p>
-<p><a href="https://github.com/drj7zz">GitHub</a> &nbsp;·&nbsp; <a href="https://drj7zz.vercel.app">Website</a></p>
+<p><a href="https://github.com/drj7zz">GitHub</a> &nbsp;·&nbsp; <a href="https://giridirghraj.com.np">Website</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/110414313?u=c2f1b3694de24a087743e7fe375a32c277e7f6ed&amp;v=4" width="180" alt="DRJ GitHub avatar" />
@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · CSS · TypeScript</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Full-stack engineer · JavaScript · CSS · TypeScript</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>8 repositories · 11 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>362 contributions · 83 active days</p></td>
 </tr>
@@ -106,8 +106,6 @@
 <table width="100%">
 <tr>
 <td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/drj7zz">GitHub</a><br /><a href="https://drj7zz.vercel.app">Website</a></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/drj7zz">GitHub</a><br /><a href="https://giridirghraj.com.np">Website</a></td>
 </tr>
 </table>
-
-<p align="center"><sub>DRJ · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=drj7zz">GitSkins</a></sub></p>
