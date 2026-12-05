@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://images.weserv.nl/?url=avatars.githubusercontent.com/u/110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&w=130&h=130&fit=cover&mask=circle" width="130" height="130" alt="DRJ" />
+  <img src="https://images.weserv.nl/?url=avatars.githubusercontent.com/u/110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&w=130&h=130&fit=cover&mask=circle" width="130" height="130" radius="50%" alt="DRJ" />
 
   [![DRJ](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=280&height=45&lines=%3E+DRJ_)](https://github.com/drj7zz)
 
-  **Full-Stack Developer & IT Student** · Nepal  
+  **Full-Stack Developer & IT Student** 
   *Building fast, minimal web applications and open-source developer tools.*
 
   [![Website](https://img.shields.io/badge/Website-0f172a?style=flat-square&logo=google-chrome&logoColor=white)](https://giridirghraj.com.np)
