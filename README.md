@@ -1,59 +1,113 @@
-<p align="center">
-  <img src="./assets/readme-banner.svg" alt="DRJ - Frontend Developer" width="100%">
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Frontend_Developer-0B2634?style=for-the-badge&logo=html5&logoColor=83E7F6" alt="Frontend developer">
-  <img src="https://img.shields.io/badge/Nepal-0B2634?style=for-the-badge&logo=googlemaps&logoColor=F5B77C" alt="Nepal">
-  <img src="https://img.shields.io/badge/Open_Source-0B2634?style=for-the-badge&logo=github&logoColor=C7A8FF" alt="Open source">
-  <a href="https://github.com/drj7zz/drj7zz/releases/latest"><img src="https://img.shields.io/github/v/release/drj7zz/drj7zz?color=83E7F6&label=Latest%20Release&style=for-the-badge&logo=git" alt="Latest Release"></a>
-</p>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · drj7zz</sub></p>
+<h1>DRJ</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Full Stack Developer | IT Student</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Nepal</sub></p>
+<p><a href="https://github.com/drj7zz">GitHub</a> &nbsp;·&nbsp; <a href="https://drj7zz.vercel.app">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/110414313?u=c2f1b3694de24a087743e7fe375a32c277e7f6ed&amp;v=4" width="180" alt="DRJ GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-<p align="center">
-  <a href="https://github.com/drj7zz"><img src="https://img.shields.io/badge/GitHub-DRJ7ZZ-101B24?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.instagram.com/drj1zz"><img src="https://img.shields.io/badge/Instagram-@DRJ1ZZ-101B24?style=flat-square&logo=instagram&logoColor=E1306C" alt="Instagram"></a>
-  <a href="mailto:giridirghraj@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-101B24?style=flat-square&logo=gmail&logoColor=83E7F6" alt="Email"></a>
-</p>
+<h2>What teams can evaluate quickly</h2>
 
-## Hey, I am DRJ
-
-I am a frontend developer and open-source contributor from **Madhesh, Nepal**, building high-performance, responsive, and accessible web experiences. I focus on clean visual architecture, resilient frontend engineering, and contributing to the open web ecosystem.
-
-## 🛠️ Tech Stack & Tools
-
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" /><br>
-      <b>JavaScript</b>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React" /><br>
-      <b>React</b>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" /><br>
-      <b>HTML5</b>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" /><br>
-      <b>CSS3</b>
-    </td>
-  </tr>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · CSS · TypeScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>8 repositories · 11 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>362 contributions · 83 active days</p></td>
+</tr>
 </table>
 
-## GitHub Live Preview
+<p><sub>Full Stack Developer | IT Student</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>8</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>11</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>362</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>14</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <a href="https://github.com/drj7zz">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=drj7zz&theme=tokyonight&hide_border=true" alt="DRJ GitHub activity" style="max-width: 100%;">
-  </a>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=drj7zz"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="DRJ GitHub proof metrics" />
+</picture></a>
 </p>
 
-<p align="center"><a href="https://github.com/drj7zz?tab=repositories"><b>Explore my live GitHub projects</b></a></p>
+<h2>Selected work</h2>
 
-## 📄 License
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&repos=drj7zz%2Fyugcoin%2Cdrj7zz%2Fkaalyug-os%2Cdrj7zz%2Fkaalyug&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&repos=drj7zz%2Fyugcoin%2Cdrj7zz%2Fkaalyug-os%2Cdrj7zz%2Fkaalyug&v=recruiter-projects-1&mode=dark" width="100%" alt="DRJ selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/drj7zz/yugcoin">yugcoin</a></h3>
+<p>YugCoin is a digital wallet platform built to make money movement more transparent, secure, and easier to understand. It combines a modern wallet inte</p>
+<p><sub>JavaScript · ⭐ 2 · 🍴 0</sub></p>
+<p><a href="https://github.com/drj7zz/yugcoin">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-This repository is distributed under the [MIT License](./LICENSE).
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/drj7zz/kaalyug-os">kaalyug-os</a></h3><p>Kaalyug OS - an interactive desktop-inspired portfolio for Dirghraj Giri.</p><p><sub>Open source · ⭐ 2</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/drj7zz/kaalyug">kaalyug</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 4</sub></p></td>
+</tr>
+</table>
 
-Built with precision by [Dirghraj Giri (DRJ7ZZ)](https://github.com/drj7zz).
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="DRJ technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>JavaScript</strong><br /><sub>60% of public code</sub></td>
+<td width="25%" align="center"><strong>CSS</strong><br /><sub>25% of public code</sub></td>
+<td width="25%" align="center"><strong>TypeScript</strong><br /><sub>9% of public code</sub></td>
+<td width="25%" align="center"><strong>HTML</strong><br /><sub>6% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="DRJ contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/drj7zz">GitHub</a><br /><a href="https://drj7zz.vercel.app">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>DRJ · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=drj7zz">GitSkins</a></sub></p>
