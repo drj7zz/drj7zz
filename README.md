@@ -12,36 +12,22 @@
 
 ---
 
-### ![Stats](https://img.icons8.com/fluency-systems-filled/20/8b949e/combo-chart.png) Overview
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&v=recruiter-stats-1&mode=light" />
     <img src="https://www.gitskins.com/api/section/stats?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Stats" />
   </picture>
-</div>
 
----
-
-### ![Projects](https://img.icons8.com/fluency-systems-filled/20/8b949e/code-folder.png) Selected Work
-
-<div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&repos=drj7zz%2Fyugcoin%2Cdrj7zz%2Fkaalyug-os%2Cdrj7zz%2Fkaalyug&v=recruiter-projects-1&mode=light" />
     <img src="https://www.gitskins.com/api/section/projects?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&repos=drj7zz%2Fyugcoin%2Cdrj7zz%2Fkaalyug-os%2Cdrj7zz%2Fkaalyug&v=recruiter-projects-1&mode=dark" width="100%" alt="Selected Work" />
   </picture>
-</div>
 
----
-
-### ![Stack](https://img.icons8.com/fluency-systems-filled/20/8b949e/layers.png) Stack & Activity
-
-<div align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&v=recruiter-stack-1&mode=light" />
     <img src="https://www.gitskins.com/api/section/stack?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Stack" />
   </picture>
-  <br /><br />
+
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&v=recruiter-heatmap-1&mode=light" />
     <img src="https://www.gitskins.com/api/section/heatmap?username=drj7zz&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110414313%3Fu%3Dc2f1b3694de24a087743e7fe375a32c277e7f6ed%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Activity" />
